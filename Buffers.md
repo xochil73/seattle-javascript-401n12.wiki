@@ -1,0 +1,4 @@
+The Buffer is part of Node.js... essentially a waiting area where streaming binary data can be manipulated or interacted with.  
+Binary data is essentially data simplified down to a binary code using Character Encoding (rules that pre-define how many bits will represent a character, ex UTF-8)  and Character Sets (defined rules of which exact number equals which exact character, ex UNICODE)
+When binary data is streaming, there needs to be enough for it to be processed, and when waiting for enough data to move forward, we call this process BUFFERING.
+Node.js will create a Buffer and we can also create our own to specify what and how we want the streaming data to be processed while we have it in the "waiting area".
