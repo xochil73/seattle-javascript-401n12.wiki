@@ -24,27 +24,48 @@ How prototype chains work: Prototype chaining is used to build new types of obje
 
 
 **When a user interacts with the HTML on a web page, there are three steps involved in getting it to trigger the JavaScript code. Together these steps are event handling. Describe these three steps.**
+
 **What does JavaScript’s JSON object do to JSON data and what does it convert a JavaScript object into?**
 **301**
+
 **Explain why we use templating in web development.**
+
 **Describe the difference between imperative and declarative programming styles.**
-**401**
+
 **What is “state”?**
+
 **Imagine I have no knowledge of web application development. Describe an example of client/server architecture for me.**
+
 **In as much detail as you can manage, describe what happens when I type a link into my address bar and hit “enter”**
+
 **A potential client comes to you with an idea for a web application, but no knowledge of how to implement it. Walk them through what you, as a developer, would recommend that they do to implement their idea into production. Include estimates of time and point out where they may expect to incur costs. Make sure you justify every decision; remember that your client has no technical knowledge, only an idea. You want to give them confidence that their idea can be implemented and work without imploding.**
+
 **Explain Node’s event loop**
+
 **What is a Javascript Promise?**
+
 **What is the difference between a Binary Tree and a Binary Search Tree?**
+
 **What is a Binary Heap?**
+
 **What’s the difference between ES5 and ES6?**
+
 **What is Webpack?**
+
 **Explain the difference between a library and a framework.**
+
 **What is “state”?**
+
 **Explain the difference between application state and view state?**
+
 **What’s the difference between a Javascript ES6 class and a ES5 constructor function?**
+
 **How does the internet work?**
+
 **When a user types in google.com in their bar, what is happening under the hood?**
+
 **If your homepage is taking 10 seconds to load, how would you debug that?**
+
 **If you have a SQL database where you only want to fetch records that start with T, but you have 20 million records, how do you avoid iterating over all 20 million records?**
+
 **How are a GET and POST structured differently?**
