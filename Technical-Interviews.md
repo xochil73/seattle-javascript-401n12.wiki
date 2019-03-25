@@ -20,7 +20,9 @@ How prototype chains work: Prototype chaining is used to build new types of obje
 * * }
 * * var c = new Obj("hello"); 
 **What does the keyword ‘this’ belong to in OOP?** THIS keyword is the reference variable. It refers to the current object. It can be used to invoke the current class constructor. It is used for referring the exact location of the input to get the output. It can be passed as an argument to a method call in the program.  
-**Talk about Built-In Objects including a. Browser Object Model, b. Document Object Model c. Global Javascript Objects**
+**Talk about Built-In Objects including a. Browser Object Model, b. Document Object Model c. Global Javascript Objects** a.The Browser Object Model (BOM) allows JavaScript to "talk to" the browser. b.The Document Object Model (DOM) is a programming interface for HTML and XML documents. It represents the page so that programs can change the document structure, style, and content. The DOM represents the document as nodes and objects. That way, programming languages can connect to the page. c.The global object provides variables and functions that are available anywhere. Mostly, the ones that are built into the language or the host environment. In a browser it is named “window”, for Node.JS it is “global”, for other environments it may have another name. For instance, we can call alert as a method of window.
+
+
 **When a user interacts with the HTML on a web page, there are three steps involved in getting it to trigger the JavaScript code. Together these steps are event handling. Describe these three steps.**
 **What does JavaScript’s JSON object do to JSON data and what does it convert a JavaScript object into?**
 **301**
