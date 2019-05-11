@@ -40,6 +40,8 @@ How prototype chains work: Prototype chaining is used to build new types of obje
 
 **A potential client comes to you with an idea for a web application, but no knowledge of how to implement it. Walk them through what you, as a developer, would recommend that they do to implement their idea into production. Include estimates of time and point out where they may expect to incur costs. Make sure you justify every decision; remember that your client has no technical knowledge, only an idea. You want to give them confidence that their idea can be implemented and work without imploding.**
 
+**What is Redux?** it is a tool to manage state using actions
+
 **Explain Node’s event loop**
 
 **What is a Javascript Promise?**
@@ -54,9 +56,9 @@ How prototype chains work: Prototype chaining is used to build new types of obje
 
 **Explain the difference between a library and a framework.**
 
-**What is “state”?**
+**What is “state”?**  all the information your app needs to render to the user
 
-**Explain the difference between application state and view state?**
+**Explain the difference between application state and view state?** App state is the state of your application which is continuous.  UI state is what the user sees and is not continuous. 
 
 **What’s the difference between a Javascript ES6 class and a ES5 constructor function?**
 
