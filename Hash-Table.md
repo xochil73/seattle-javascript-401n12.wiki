@@ -1,0 +1,9 @@
+Hashing is a technique that is used to uniquely identify a specific object from a group of similar objects. Hashing is a technique that is used to uniquely identify a specific object from a group of similar objects.  The values are then stored in a data structure called hash table. The idea of hashing is to distribute entries (key/value pairs) uniformly across an array. Each element is assigned a key (converted key). By using that key you can access the element in O(1) time. Using the key, the algorithm (hash function) computes an index that suggests where an entry can be found or inserted.Hashing is implemented in two steps:
+An element is converted into an integer by using a hash function. This element can be used as an index to store the original element, which falls into the hash table.
+The element is stored in the hash table where it can be quickly retrieved using hashed key.
+### Hash function
+A hash function is any function that can be used to map a data set of an arbitrary size to a data set of a fixed size, which falls into the hash table. The values returned by a hash function are called hash values, hash codes, hash sums, or simply hashes.
+### Hash table
+A hash table is a data structure that is used to store keys/value pairs. It uses a hash function to compute an index into an array in which an element will be inserted or searched. By using a good hash function, hashing can work well. Under reasonable assumptions, the average time required to search for an element in a hash table is O(1).
+In computing, a hash table (hash map) is a data structure that implements an associative array abstract data type, a structure that can map keys to values. A hash table uses a hash function to compute an index into an array of buckets or slots, from which the desired value can be found.
+
