@@ -71,3 +71,15 @@ How prototype chains work: Prototype chaining is used to build new types of obje
 **If you have a SQL database where you only want to fetch records that start with T, but you have 20 million records, how do you avoid iterating over all 20 million records?**
 
 **How are a GET and POST structured differently?**
+
+** Express is used to build restful API's in applications
+
+** What is a restful API - what action can you do with the API, what kind of objects can you make with the API... a request that has all the information it needs to receive a response... Has to have ACTIONS: HTTP(GET,POST,PUT,DELETE) and the resources will be represented by something in the URL.
+
+** Route is a mapping between a URL and an action.
+
+** Component is an encapsulation of UI function (CSS, HTML,JS, and JSX)
+
+** the BIG O of INORDER, PREORDER and POSTORDER: TIME O(n) SPACE O(H)
+
+**Mongoose JS is a ORM(Object Relational Mapper)
